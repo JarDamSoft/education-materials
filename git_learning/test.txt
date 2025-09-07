@@ -1,0 +1,2 @@
+used commad: echo text > test.txt to create file called test with content
+Adding new line to text file with use of >> test.txt
